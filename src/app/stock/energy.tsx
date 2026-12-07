@@ -1,0 +1,24 @@
+import { View, Text, StyleSheet } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+
+export default function EnergyScreen() {
+  return (
+    <SafeAreaView style={styles.container}>
+      <Text style={styles.text}>Energy Screen</Text>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#0B0F1A',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  text: {
+    color: '#fff',
+    fontSize: 22,
+    fontWeight: '600',
+  },
+});
